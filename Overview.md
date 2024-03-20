@@ -1,4 +1,4 @@
-Welcome to the i8-workflows wiki!
+Welcome to the i8-workflows wiki! This is intended as a walkthrough of the steps to batch ingest materials onto ProvLibDigital.
 
 ## Preparation
 
@@ -21,6 +21,8 @@ Rename to [collection-number].csv
 ## Ingest
 
 [Full details here](https://github.com/jsferris/i8-workflows/wiki/Ingest-process)
+
+
 
 ### Workbench
 
