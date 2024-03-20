@@ -1,8 +1,8 @@
-### Metadata
+Islandora Workbench requires several files to run a batch ingest.
 
-More information about creating, formatting, and normalizing metadata
-
-* 
+* CSV file with metadata
+* YML file with instructions for workbench
+* Media files that correspond 
 
 ### Files
 
@@ -10,8 +10,12 @@ More information about creating, formatting, and normalizing metadata
 |----------|------------------------------------------------------------------------------|-------------|------------------------------|--------------------------------------------------|
 | CSV      | Contains the metadata for a batch ingest.                                    | Staging     | [coll-number].csv            | `/mnt/ingest/002-01-01/002-01-01.csv`              |
 |          |                                                                              | Production  | [coll-number].csv            | `/mnt/ingest/002-01-01/002-01-01.csv`              |
-| YML      | Contains the instructions for Islandora Workbench to run the ingest command. | Staging     | create_s_[your initials].yml | `/opt/islandora-workbench/create_s_jsf.yml`        |
+| YML      | Contains the instructions for Islandora Workbench to run the ingest command. | Staging     | create_s_[your initials].yml | /opt/islandora-workbench/**create_s_jsf**.yml        |
 |          |                                                                              | Production  | create_p_[your initials].yml | `/mnt/ingest/islandora-workbench/create_p_jsf.yml` |
+
+### Metadata
+
+More information about creating, formatting, and normalizing metadata
 
 **CSV file**
 
