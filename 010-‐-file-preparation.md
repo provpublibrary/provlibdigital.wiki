@@ -2,9 +2,11 @@ Islandora Workbench requires several files to run a batch ingest.
 
 * CSV file with metadata
 * YML file with instructions for workbench
-* Media files that correspond 
+* The media files (images, PDFs, etc.) for repository items.
 
 ### Files
+
+
 
 | Filetype   | Description                                                                      | Environment          | Filename format              | Example location                                   |
 |------------|----------------------------------------------------------------------------------|----------------------|------------------------------|----------------------------------------------------|
