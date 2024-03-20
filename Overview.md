@@ -20,6 +20,8 @@ Rename to [collection-number].csv
 
 ## Ingest
 
+[Full details here](https://github.com/jsferris/i8-workflows/wiki/Ingest-process)
+
 ### Workbench
 
 **Run check**
