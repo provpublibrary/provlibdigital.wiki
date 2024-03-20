@@ -6,6 +6,8 @@ In your terminal:
 
 `ssh islandora@[staging.]provlibdigital.org`
 
+Navigate to the `islandora_workbench` directory. This is where you will run workbench commands from.
+
 `cd /mnt/ingest/islandora_workbench`
 
 _NOTE - on staging, the `islandora_workbench` directory is located at `/opt/ppl-islandora/`_
