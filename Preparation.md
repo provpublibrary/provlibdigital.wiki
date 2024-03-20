@@ -1,3 +1,19 @@
+### Metadata
+
+**i8 metadata template**
+
+### Files
+
+**CSV file**
+
+Download from Google Sheets.
+
+Rename to [collection-number].csv
+
+**YML file**
+
+**Media files**
+
 ### ProvLibDigital
 
 **Create the collection**
