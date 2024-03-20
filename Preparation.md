@@ -15,4 +15,4 @@
 
 **Confirm Node ID**
 
-Click on "Edit," "Media," etc. to see the five digit Node ID, Drupal's unique identifier for the collection, in the page URL (example: https://provlibdigital.org/node/ **18350** /edit). This value will go in the `field_member_of` column of the metadata spreadsheet. 
+Click on "Edit," "Media," etc. to see the five digit Node ID, Drupal's unique identifier for the collection, embedded in the page URL (example: https://provlibdigital.org/node/18350/edit). This value will go in the `field_member_of` column of the metadata spreadsheet. 
