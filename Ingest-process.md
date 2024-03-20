@@ -1,6 +1,8 @@
 ## Ingest
 
-### Connect to server
+###Confirm your files are in place
+
+### Connect to PLD server
 
 In your terminal:
 
