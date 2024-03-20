@@ -1,5 +1,15 @@
 ## Ingest
 
+### Connect to server
+
+In your terminal:
+
+`ssh islandora@[staging.]provlibdigital.org`
+
+`cd /mnt/ingest/islandora_workbench`
+
+_NOTE - on staging, the `islandora_workbench` directory is located at `/opt/ppl-islandora/`_
+
 ### Workbench
 
 **Run check**
