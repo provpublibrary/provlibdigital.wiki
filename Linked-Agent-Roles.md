@@ -1,4 +1,6 @@
-Linked agents are the individuals or organizations that are connected to materials in the collections. 
+Linked agents are the individuals or organizations that are connected to materials in the collections.
+
+An item can have multiple Linked Agents, separated by the pipe character "|"
 
 Three letter role codes from the relators taxonomy define the relationship between materials and linked agents. 
 
@@ -7,7 +9,11 @@ The linked agent will also need to be defined as either a `person` or `corporate
 
 The prefix for `field_linked_agent` is structured as `relators:[role]:[person/corporate_body]:[Name]`.
 
-> _Example: relators:pro:corporate_body:AS220|relators:dst:corporate_body:Cox Communications|relators:pro:person:Goulis, Richard_
+> **Example:** _A video was produced by the organization AS220 and the individual Richard Goulis, and distributed by Cox Communications._
+> 
+> _The value for field_linked_agent is:_
+>
+> _`relators:pro:corporate_body:AS220|relators:dst:corporate_body:Cox Communications|relators:pro:person:Goulis, Richard`_
 
 **Commonly used roles are in bold.**
 
