@@ -14,7 +14,7 @@ Architect |	relators:arc
 Arranger |	relators:arr
 Art copyist |	relators:acp
 Art director |	relators:adi
-**Artist |	relators:art**
+**Artist** |	**relators:art**
 Artistic director |	relators:ard
 Assignee |	relators:asg
 Associated name |	relators:asn
