@@ -13,6 +13,10 @@ Welcome to the i8-workflows wiki! This is intended as a walkthrough of the steps
 
 * [Migrating Metadata with Workbench](https://docs.google.com/document/d/1imF1YDR5dWgUt-R3h7RKf1ugShdoq1SNfYC1NEfVh5w/edit?usp=drive_link)
 
+* [Born-Digital Site Owner's Manual](https://docs.google.com/document/d/1_IfLCp8At7aYYFbZmnSkYPYHktWRZMc_yvBCGf9BLDw/edit?usp=sharing)
+
+* [Preparing Metadata for Ingest into Islandora with Workbench](https://docs.google.com/document/d/1tC3PV8QWUJmzMsklx-4cLnXTNtzZcXXwu75ci-NU_fA/edit?usp=sharing)
+
 ## Preparation
 
 ### Metadata
