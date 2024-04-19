@@ -1,5 +1,18 @@
 Welcome to the i8-workflows wiki! This is intended as a walkthrough of the steps to batch ingest materials onto ProvLibDigital.
 
+# Reference Documents
+
+* [i8 Theme Taxonomies](https://docs.google.com/document/d/1qlXg9BuQVo-ncJPf6LC5IBl8LLX8DS02165aM4BkLU8/edit?usp=sharing) describe:
+
+    * Object View Configurations
+    * Resource Types
+    * Models
+    * Fields
+    * EDTF values
+    * Relationship types
+
+* [Migrating Metadata with Workbench](https://docs.google.com/document/d/1imF1YDR5dWgUt-R3h7RKf1ugShdoq1SNfYC1NEfVh5w/edit?usp=drive_link)
+
 ## Preparation
 
 ### Metadata
