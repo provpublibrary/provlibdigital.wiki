@@ -2,6 +2,10 @@ Welcome to the i8-workflows wiki! This is intended as a walkthrough of the steps
 
 # Reference Documents
 
+* [Official Islandora Documentation](https://islandora.github.io/documentation/)
+
+* [Islandora Workbench Documentation](https://mjordan.github.io/islandora_workbench_docs/)
+
 * [i8 Theme Taxonomies](https://docs.google.com/document/d/1qlXg9BuQVo-ncJPf6LC5IBl8LLX8DS02165aM4BkLU8/edit?usp=sharing) describe:
 
     * Object View Configurations
