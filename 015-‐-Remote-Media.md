@@ -15,9 +15,9 @@ Assign a category and add to playlist
 
 **Metadata Prep**
 
-| `field_model` | `field_resource_type` | `field_display_hint` | `field_media_oembed_video` |
-|---------------|-----------------------|----------------------|----------------------------|
-| Video         | Moving Image          | Remote Media         | [YouTube URL]              |
+|`file`  | `field_model` | `field_resource_type` | `field_display_hint` | `url_alias`                |
+|--------|---------------|-----------------------|----------------------|----------------------------|
+|[id].jpg| Image         | Still Image           | Open Seadragon       | /islandora/object/[id]     |
 
 **Point metadata records to corresponding YouTube links**
 
