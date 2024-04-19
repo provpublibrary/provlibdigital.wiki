@@ -15,7 +15,7 @@ Welcome to the i8-workflows wiki! This is intended as a walkthrough of the steps
     * Models
     * Fields
     * EDTF values
-    * Relationship types
+    * [Relationship types](https://github.com/provpublibrary/provlibdigital/wiki/Linked-Agent-Roles)
 
 * [Migrating Metadata with Workbench](https://docs.google.com/document/d/1imF1YDR5dWgUt-R3h7RKf1ugShdoq1SNfYC1NEfVh5w/edit?usp=drive_link)
 
