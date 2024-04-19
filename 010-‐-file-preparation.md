@@ -17,7 +17,7 @@ Islandora Workbench requires several files to run a batch ingest.
 
 ### Metadata
 
-Metadata template
+[Metadata Template](https://docs.google.com/spreadsheets/d/1P1zzjoDNkNJlgZ37hr20XdqGSK39at-9dAIz8O73Zqo/edit)
 
 Field descriptions
 
