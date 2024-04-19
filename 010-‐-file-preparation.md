@@ -17,9 +17,15 @@ Islandora Workbench requires several files to run a batch ingest.
 
 ### Metadata
 
+Metadata template
+
+Field descriptions
+
 More information about creating, formatting, and normalizing metadata
 
 **CSV file**
+
+Google Drive > Shared Drives > Digital Collections > Metadata for Digitized Collections > [collection]
 
 Download from Google Sheets.
 
