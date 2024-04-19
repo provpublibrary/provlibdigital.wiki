@@ -2,6 +2,8 @@ Welcome to the i8-workflows wiki! This is intended as a walkthrough of the steps
 
 # Reference Documents
 
+* [i8 metadata template](https://docs.google.com/spreadsheets/d/1P1zzjoDNkNJlgZ37hr20XdqGSK39at-9dAIz8O73Zqo/edit?usp=sharing)
+
 * [Official Islandora Documentation](https://islandora.github.io/documentation/)
 
 * [Islandora Workbench Documentation](https://mjordan.github.io/islandora_workbench_docs/)
