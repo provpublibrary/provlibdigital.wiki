@@ -1,10 +1,6 @@
 Video content is hosted on PPL's YouTube account, which is then embedded on ProvLibDigital through the "Remote Media" view.
 
-**Metadata Prep**
 
-| `field_model` | `field_resource_type` | `field_display_hint` | `field_media_oembed_video` |
-|---------------|-----------------------|----------------------|----------------------------|
-| Video         | Moving Image          | Remote Media         | [YouTube URL]              |
 
 **Upload to YouTube**
 
@@ -16,6 +12,12 @@ password:  `pplSM-2020!`
 Leave unlisted
 
 Assign a category and add to playlist
+
+**Metadata Prep**
+
+| `field_model` | `field_resource_type` | `field_display_hint` | `field_media_oembed_video` |
+|---------------|-----------------------|----------------------|----------------------------|
+| Video         | Moving Image          | Remote Media         | [YouTube URL]              |
 
 **Point metadata records to corresponding YouTube links**
 
