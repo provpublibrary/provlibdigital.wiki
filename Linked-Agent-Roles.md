@@ -1,3 +1,16 @@
+Linked agents are the individuals or organizations that are connected to materials in the collections. 
+
+Three letter role codes from the relators taxonomy define the relationship between materials and linked agents. 
+
+The linked agent will also need to be defined as either a `person` or `corporate_body`.
+
+
+The prefix for `field_linked_agent` is structured as `relators:[role]:[person/corporate_body]:[Name]`.
+
+> _Example: relators:pro:corporate_body:AS220|relators:dst:corporate_body:Cox Communications|relators:pro:person:Goulis, Richard_
+
+**Commonly used roles are in bold.**
+
 Role | Prefix
 ----|----
 Abridger |	relators:abr
