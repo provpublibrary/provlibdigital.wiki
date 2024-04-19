@@ -1,274 +1,273 @@
 Role | Prefix
 ----|----
-Abridger (abr) | relators:abr
-Actor (act) | relators:act
-Adapter (adp) | relators:adp
-Addressee (rcp) | relators:rcp
-Analyst (anl) | relators:anl
-Animator (anm) | relators:anm
-Annotator (ann) | relators:ann
-Appellant (apl) | relators:apl
-Appellee (ape) | relators:ape
-Applicant (app) | relators:app
-Architect (arc) | relators:arc
-Arranger (arr) | relators:arr
-Art copyist (acp) | relators:acp
-Art director (adi) | relators:adi
-Artist (art) | relators:art
-Artistic director (ard) | relators:ard
-Assignee (asg) | relators:asg
-Associated name (asn) | relators:asn
-Attributed name (att) | relators:att
-Auctioneer (auc) | relators:auc
-Author (aut) | relators:aut
-Author in quotations or text abstracts (aqt) | relators:aqt
-Author of afterword, colophon, etc. (aft) | relators:aft
-Author of dialog (aud) | relators:aud
-Author of introduction, etc. (aui) | relators:aui
-Autographer (ato) | relators:ato
-Bibliographic antecedent (ant) | relators:ant
-Binder (bnd) | relators:bnd
-Binding designer (bdd) | relators:bdd
-Blurb writer (blw) | relators:blw
-Book designer (bkd) | relators:bkd
-Book producer (bkp) | relators:bkp
-Bookjacket designer (bjd) | relators:bjd
-Bookplate designer (bpd) | relators:bpd
-Bookseller (bsl) | relators:bsl
-Braille embosser (brl) | relators:brl
-Broadcaster (brd) | relators:brd
-Calligrapher (cll) | relators:cll
-Cartographer (ctg) | relators:ctg
-Caster (cas) | relators:cas
-Censor (cns) | relators:cns
-Choreographer (chr) | relators:chr
-Cinematographer (cng) | relators:cng
-Client (cli) | relators:cli
-Collaborator (clb; deprecated, use Contributor) | relators:clb
-Collection registrar (cor) | relators:cor
-Collector (col) | relators:col
-Collotyper (clt) | relators:clt
-Colorist (clr) | relators:clr
-Commentator (cmm) | relators:cmm
-Commentator for written text (cwt) | relators:cwt
-Compiler (com) | relators:com
-Complainant (cpl) | relators:cpl
-Complainant-appellant (cpt) | relators:cpt
-Complainant-appellee (cpe) | relators:cpe
-Composer (cmp) | relators:cmp
-Compositor (cmt) | relators:cmt
-Conceptor (ccp) | relators:ccp
-Conductor (cnd) | relators:cnd
-Conservator (con) | relators:con
-Consultant (csl) | relators:csl
-Consultant to a project (csp) | relators:csp
-Contestant (cos) | relators:cos
-Contestant-appellant (cot) | relators:cot
-Contestant-appellee (coe) | relators:coe
-Contestee (cts) | relators:cts
-Contestee-appellant (ctt) | relators:ctt
-Contestee-appellee (cte) | relators:cte
-Contractor (ctr) | relators:ctr
-Contributor (ctb) | relators:ctb
-Copyright claimant (cpc) | relators:cpc
-Copyright holder (cph) | relators:cph
-Corrector (crr) | relators:crr
-Correspondent (crp) | relators:crp
-Costume designer (cst) | relators:cst
-Court governed (cou) | relators:cou
-Court reporter (crt) | relators:crt
-Cover designer (cov) | relators:cov
-Creator (cre) | relators:cre
-Curator (cur) | relators:cur
-Dancer (dnc) | relators:dnc
-Data contributor (dtc) | relators:dtc
-Data manager (dtm) | relators:dtm
-Dedicatee (dte) | relators:dte
-Dedicator (dto) | relators:dto
-Defendant (dfd) | relators:dfd
-Defendant-appellant (dft) | relators:dft
-Defendant-appellee (dfe) | relators:dfe
-Degree granting institution (dgg) | relators:dgg
-Degree supervisor (dgs) | relators:dgs
-Delineator (dln) | relators:dln
-Depicted (dpc) | relators:dpc
-Depositor (dpt) | relators:dpt
-Designer (dsr) | relators:dsr
-Director (drt) | relators:drt
-Dissertant (dis) | relators:dis
-Distribution place (dbp) | relators:dbp
-Distributor (dst) | relators:dst
-Donor (dnr) | relators:dnr
-Draftsman (drm) | relators:drm
-Dubious author (dub) | relators:dub
-Editor (edt) | relators:edt
-Editor of compilation (edc) | relators:edc
-Editor of moving image work (edm) | relators:edm
-Electrician (elg) | relators:elg
-Electrotyper (elt) | relators:elt
-Enacting jurisdiction (enj) | relators:enj
-Engineer (eng) | relators:eng
-Engraver (egr) | relators:egr
-Etcher (etr) | relators:etr
-Event place (evp) | relators:evp
-Expert (exp) | relators:exp
-Facsimilist (fac) | relators:fac
-Field director (fld) | relators:fld
-Film director (fmd) | relators:fmd
-Film distributor (fds) | relators:fds
-Film editor (flm) | relators:flm
-Film producer (fmp) | relators:fmp
-Filmmaker (fmk) | relators:fmk
-First party (fpy) | relators:fpy
-Forger (frg) | relators:frg
-Former owner (fmo) | relators:fmo
-Funder (fnd) | relators:fnd
-Geographic information specialist (gis) | relators:gis
-Graphic technician (grt; deprecated, use Artist) | relators:grt
-Honoree (hnr) | relators:hnr
-Host (hst) | relators:hst
-Host institution (his) | relators:his
-Illuminator (ilu) | relators:ilu
-Illustrator (ill) | relators:ill
-Inscriber (ins) | relators:ins
-Instrumentalist (itr) | relators:itr
-Interviewee (ive) | relators:ive
-Interviewer (ivr) | relators:ivr
-Inventor (inv) | relators:inv
-Issuing body (isb) | relators:isb
-Judge (jud) | relators:jud
-Jurisdiction governed (jug) | relators:jug
-Laboratory (lbr) | relators:lbr
-Laboratory director (ldr) | relators:ldr
-Landscape architect (lsa) | relators:lsa
-Lead (led) | relators:led
-Lender (len) | relators:len
-Libelant (lil) | relators:lil
-Libelant-appellant (lit) | relators:lit
-Libelant-appellee (lie) | relators:lie
-Libelee (lel) | relators:lel
-Libelee-appellant (let) | relators:let
-Libelee-appellee (lee) | relators:lee
-Librettist (lbt) | relators:lbt
-Licensee (lse) | relators:lse
-Licensor (lso) | relators:lso
-Lighting designer (lgd) | relators:lgd
-Lithographer (ltg) | relators:ltg
-Lyricist (lyr) | relators:lyr
-Manufacture place (mfp) | relators:mfp
-Manufacturer (mfr) | relators:mfr
-Marbler (mrb) | relators:mrb
-Markup editor (mrk) | relators:mrk
-Medium (med) | relators:med
-Metadata contact (mdc) | relators:mdc
-Metal-engraver (mte) | relators:mte
-Minute taker (mtk) | relators:mtk
-Moderator (mod) | relators:mod
-Monitor (mon) | relators:mon
-Music copyist (mcp) | relators:mcp
-Musical director (msd) | relators:msd
-Musician (mus) | relators:mus
-Narrator (nrt) | relators:nrt
-Onscreen presenter (osp) | relators:osp
-Opponent (opn) | relators:opn
-Organizer (orm) | relators:orm
-Originator (org) | relators:org
-Other (oth) | relators:oth
-Owner (own) | relators:own
-Panelist (pan) | relators:pan
-Papermaker (ppm) | relators:ppm
-Patent applicant (pta) | relators:pta
-Patent holder (pth) | relators:pth
-Patron (pat) | relators:pat
-Performer (prf) | relators:prf
-Permitting agency (pma) | relators:pma
-Photographer (pht) | relators:pht
-Plaintiff (ptf) | relators:ptf
-Plaintiff-appellant (ptt) | relators:ptt
-Plaintiff-appellee (pte) | relators:pte
-Platemaker (plt) | relators:plt
-Praeses (pra) | relators:pra
-Presenter (pre) | relators:pre
-Printer (prt) | relators:prt
-Printer of plates (pop) | relators:pop
-Printmaker (prm) | relators:prm
-Process contact (prc) | relators:prc
-Producer (pro) | relators:pro
-Production company (prn) | relators:prn
-Production designer (prs) | relators:prs
-Production manager (pmn) | relators:pmn
-Production personnel (prd) | relators:prd
-Production place (prp) | relators:prp
-Programmer (prg) | relators:prg
-Project director (pdr) | relators:pdr
-Proofreader (pfr) | relators:pfr
-Provider (prv) | relators:prv
-Publication place (pup) | relators:pup
-Publisher (pbl) | relators:pbl
-Publishing director (pbd) | relators:pbd
-Puppeteer (ppt) | relators:ppt
-Radio director (rdd) | relators:rdd
-Radio producer (rpc) | relators:rpc
-Recording engineer (rce) | relators:rce
-Recordist (rcd) | relators:rcd
-Redaktor (red) | relators:red
-Renderer (ren) | relators:ren
-Reporter (rpt) | relators:rpt
-Repository (rps) | relators:rps
-Research team head (rth) | relators:rth
-Research team member (rtm) | relators:rtm
-Researcher (res) | relators:res
-Respondent (rsp) | relators:rsp
-Respondent-appellant (rst) | relators:rst
-Respondent-appellee (rse) | relators:rse
-Responsible party (rpy) | relators:rpy
-Restager (rsg) | relators:rsg
-Restorationist (rsr) | relators:rsr
-Reviewer (rev) | relators:rev
-Rubricator (rbr) | relators:rbr
-Scenarist (sce) | relators:sce
-Scientific advisor (sad) | relators:sad
-Screenwriter (aus) | relators:aus
-Scribe (scr) | relators:scr
-Sculptor (scl) | relators:scl
-Second party (spy) | relators:spy
-Secretary (sec) | relators:sec
-Seller (sll) | relators:sll
-Set designer (std) | relators:std
-Setting (stg) | relators:stg
-Signer (sgn) | relators:sgn
-Singer (sng) | relators:sng
-Sound designer (sds) | relators:sds
-Speaker (spk) | relators:spk
-Sponsor (spn) | relators:spn
-Stage director (sgd) | relators:sgd
-Stage manager (stm) | relators:stm
-Standards body (stn) | relators:stn
-Stereotyper (str) | relators:str
-Storyteller (stl) | relators:stl
-Supporting host (sht) | relators:sht
-Surveyor (srv) | relators:srv
-Teacher (tch) | relators:tch
-Technical director (tcd) | relators:tcd
-Television director (tld) | relators:tld
-Television producer (tlp) | relators:tlp
-Thesis advisor (ths) | relators:ths
-Transcriber (trc) | relators:trc
-Translator (trl) | relators:trl
-Type designer (tyd) | relators:tyd
-Typographer (tyg) | relators:tyg
-University place (uvp) | relators:uvp
-Videographer (vdg) | relators:vdg
-Vocalist (voc; deprecated, use Singer) | relators:voc
-Voice actor (vac) | relators:vac
-Witness (wit) | relators:wit
-Wood engraver (wde) | relators:wde
-Woodcutter (wdc) | relators:wdc
-Writer of accompanying material (wam) | relators:wam
-Writer of added commentary (wac) | relators:wac
-Writer of added lyrics (wal) | relators:wal
-Writer of added text (wat) | relators:wat
-Writer of introduction (win) | relators:win
-Writer of preface (wpr) | relators:wpr
-Writer of supplementary textual content (wst) | relators:wst
-
+Abridger |	relators:abr
+Actor |	relators:act
+Adapter |	relators:adp
+Addressee |	relators:rcp
+Analyst |	relators:anl
+Animator |	relators:anm
+Annotator |	relators:ann
+Appellant |	relators:apl
+Appellee |	relators:ape
+Applicant |	relators:app
+Architect |	relators:arc
+Arranger |	relators:arr
+Art copyist |	relators:acp
+Art director |	relators:adi
+**Artist |	relators:art**
+Artistic director |	relators:ard
+Assignee |	relators:asg
+Associated name |	relators:asn
+Attributed name |	relators:att
+Auctioneer |	relators:auc
+**Author |	relators:aut**
+Author in quotations or text abstracts |	relators:aqt
+Author of afterword, colophon, etc. |	relators:aft
+Author of dialog |	relators:aud
+Author of introduction, etc. |	relators:aui
+Autographer |	relators:ato
+Bibliographic antecedent |	relators:ant
+Binder |	relators:bnd
+Binding designer |	relators:bdd
+Blurb writer |	relators:blw
+Book designer |	relators:bkd
+Book producer |	relators:bkp
+Bookjacket designer |	relators:bjd
+Bookplate designer |	relators:bpd
+Bookseller |	relators:bsl
+Braille embosser |	relators:brl
+Broadcaster |	relators:brd
+Calligrapher |	relators:cll
+Cartographer |	relators:ctg
+Caster |	relators:cas
+Censor |	relators:cns
+Choreographer |	relators:chr
+Cinematographer |	relators:cng
+Client |	relators:cli
+Collaborator (Depricated; use Contributor (relators:ctb)) |	relators:clb
+Collection registrar |	relators:cor
+Collector |	relators:col
+Collotyper |	relators:clt
+Colorist |	relators:clr
+Commentator |	relators:cmm
+Commentator for written text |	relators:cwt
+Compiler |	relators:com
+Complainant |	relators:cpl
+Complainant-appellant |	relators:cpt
+Complainant-appellee |	relators:cpe
+Composer |	relators:cmp
+Compositor |	relators:cmt
+Conceptor |	relators:ccp
+Conductor |	relators:cnd
+Conservator |	relators:con
+Consultant |	relators:csl
+Consultant to a project |	relators:csp
+Contestant |	relators:cos
+Contestant-appellant |	relators:cot
+Contestant-appellee |	relators:coe
+Contestee |	relators:cts
+Contestee-appellant |	relators:ctt
+Contestee-appellee |	relators:cte
+Contractor |	relators:ctr
+**Contributor |	relators:ctb**
+Copyright claimant |	relators:cpc
+Copyright holder |	relators:cph
+Corrector |	relators:crr
+**Correspondent |	relators:crp**
+Costume designer |	relators:cst
+Court governed |	relators:cou
+Court reporter |	relators:crt
+Cover designer |	relators:cov
+**Creator |	relators:cre**
+**Curator |	relators:cur**
+Dancer |	relators:dnc
+Data contributor |	relators:dtc
+Data manager |	relators:dtm
+Dedicatee |	relators:dte
+Dedicator |	relators:dto
+Defendant |	relators:dfd
+Defendant-appellant |	relators:dft
+Defendant-appellee |	relators:dfe
+Degree granting institution |	relators:dgg
+Degree supervisor |	relators:dgs
+Delineator |	relators:dln
+Depicted |	relators:dpc
+Depositor |	relators:dpt
+Designer |	relators:dsr
+Director |	relators:drt
+Dissertant |	relators:dis
+Distribution place |	relators:dbp
+Distributor |	relators:dst
+**Donor |	relators:dnr**
+Draftsman |	relators:drm
+Dubious author |	relators:dub
+**Editor |	relators:edt**
+Editor of compilation |	relators:edc
+Editor of moving image work |	relators:edm
+Electrician |	relators:elg
+Electrotyper |	relators:elt
+Enacting jurisdiction |	relators:enj
+Engineer |	relators:eng
+Engraver |	relators:egr
+Etcher |	relators:etr
+Event place |	relators:evp
+Expert |	relators:exp
+Facsimilist |	relators:fac
+Field director |	relators:fld
+Film director |	relators:fmd
+Film distributor |	relators:fds
+Film editor |	relators:flm
+Film producer |	relators:fmp
+**Filmmaker |	relators:fmk**
+First party |	relators:fpy
+Forger |	relators:frg
+Former owner |	relators:fmo
+**Funder |	relators:fnd**
+Geographic information specialist |	relators:gis
+Graphic technician |	relators:grt
+Honoree |	relators:hnr
+Host |	relators:hst
+Host institution |	relators:his
+Illuminator |	relators:ilu
+**Illustrator |	relators:ill**
+Inscriber |	relators:ins
+Instrumentalist |	relators:itr
+**Interviewee |	relators:ive**
+**Interviewer |	relators:ivr**
+Inventor |	relators:inv
+Issuing body |	relators:isb
+Judge |	relators:jud
+Jurisdiction governed |	relators:jug
+Laboratory |	relators:lbr
+Laboratory director |	relators:ldr
+Landscape architect |	relators:lsa
+Lead |	relators:led
+Lender |	relators:len
+Libelant |	relators:lil
+Libelant-appellant |	relators:lit
+Libelant-appellee |	relators:lie
+Libelee |	relators:lel
+Libelee-appellant |	relators:let
+Libelee-appellee |	relators:lee
+Librettist |	relators:lbt
+Licensee |	relators:lse
+Licensor |	relators:lso
+Lighting designer |	relators:lgd
+Lithographer |	relators:ltg
+Lyricist |	relators:lyr
+Manufacture place |	relators:mfp
+Manufacturer |	relators:mfr
+Marbler |	relators:mrb
+Markup editor |	relators:mrk
+Medium |	relators:med
+Metadata contact |	relators:mdc
+Metal-engraver |	relators:mte
+Minute taker |	relators:mtk
+Moderator |	relators:mod
+Monitor |	relators:mon
+Music copyist |	relators:mcp
+Musical director |	relators:msd
+Musician |	relators:mus
+Narrator |	relators:nrt
+Onscreen presenter |	relators:osp
+Opponent |	relators:opn
+Organizer |	relators:orm
+Originator |	relators:org
+Other |	relators:oth
+Owner |	relators:own
+Panelist |	relators:pan
+Papermaker |	relators:ppm
+Patent applicant |	relators:pta
+Patent holder |	relators:pth
+Patron |	relators:pat
+Performer |	relators:prf
+Permitting agency |	relators:pma
+Photographer |	relators:pht
+Plaintiff |	relators:ptf
+Plaintiff-appellant |	relators:ptt
+Plaintiff-appellee |	relators:pte
+Platemaker |	relators:plt
+Praeses |	relators:pra
+Presenter |	relators:pre
+Printer |	relators:prt
+Printer of plates |	relators:pop
+Printmaker |	relators:prm
+Process contact |	relators:prc
+Producer |	relators:pro
+Production company |	relators:prn
+Production designer |	relators:prs
+Production manager |	relators:pmn
+Production personnel |	relators:prd
+Production place |	relators:prp
+Programmer |	relators:prg
+Project director |	relators:pdr
+Proofreader |	relators:pfr
+Provider |	relators:prv
+Publication place |	relators:pup
+**Publisher |	relators:pbl**
+Publishing director |	relators:pbd
+Puppeteer |	relators:ppt
+Radio director |	relators:rdd
+Radio producer |	relators:rpc
+Recording engineer |	relators:rce
+Recordist |	relators:rcd
+Redactor |	relators:red
+Renderer |	relators:ren
+Reporter |	relators:rpt
+Repository |	relators:rps
+Research team head |	relators:rth
+Research team member |	relators:rtm
+Researcher |	relators:res
+Respondent |	relators:rsp
+Respondent-appellant |	relators:rst
+Respondent-appellee |	relators:rse
+Responsible party |	relators:rpy
+Restager |	relators:rsg
+Restorationist |	relators:rsr
+Reviewer |	relators:rev
+Rubricator |	relators:rbr
+Scenarist |	relators:sce
+Scientific advisor |	relators:sad
+Screenwriter |	relators:aus
+Scribe |	relators:scr
+Sculptor |	relators:scl
+Second party |	relators:spy
+Secretary |	relators:sec
+Seller |	relators:sll
+Set designer |	relators:std
+Setting |	relators:stg
+Signer |	relators:sgn
+Singer |	relators:sng
+Sound designer |	relators:sds
+Speaker |	relators:spk
+Sponsor |	relators:spn
+Stage director |	relators:sgd
+Stage manager |	relators:stm
+Standards body |	relators:stn
+Stereotyper |	relators:str
+Storyteller |	relators:stl
+Supporting host |	relators:sht
+Surveyor |	relators:srv
+Teacher |	relators:tch
+Technical director |	relators:tcd
+Television director |	relators:tld
+Television producer |	relators:tlp
+Thesis advisor |	relators:ths
+Transcriber |	relators:trc
+Translator |	relators:trl
+Type designer |	relators:tyd
+Typographer |	relators:tyg
+University place |	relators:uvp
+Videographer |	relators:vdg
+Vocalist (Depricated; use Singerrelators:sng) |	relators:voc
+Voice actor |	relators:vac
+Witness |	relators:wit
+Wood engraver |	relators:wde
+Woodcutter |	relators:wdc
+Writer of accompanying material |	relators:wam
+Writer of added commentary |	relators:wac
+Writer of added lyrics |	relators:wal
+Writer of added text |	relators:wat
+Writer of introduction |	relators:win
+Writer of preface |	relators:wpr
+Writer of supplementary textual content |	relators:wst
