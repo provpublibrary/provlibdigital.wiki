@@ -69,17 +69,17 @@ Contestee |	relators:cts
 Contestee-appellant |	relators:ctt
 Contestee-appellee |	relators:cte
 Contractor |	relators:ctr
-**Contributor |	relators:ctb**
+**Contributor** |	**relators:ctb**
 Copyright claimant |	relators:cpc
 Copyright holder |	relators:cph
 Corrector |	relators:crr
-**Correspondent |	relators:crp**
+**Correspondent** |	**relators:crp**
 Costume designer |	relators:cst
 Court governed |	relators:cou
 Court reporter |	relators:crt
 Cover designer |	relators:cov
-**Creator |	relators:cre**
-**Curator |	relators:cur**
+**Creator** |	**relators:cre**
+**Curator** |	**relators:cur**
 Dancer |	relators:dnc
 Data contributor |	relators:dtc
 Data manager |	relators:dtm
@@ -98,10 +98,10 @@ Director |	relators:drt
 Dissertant |	relators:dis
 Distribution place |	relators:dbp
 Distributor |	relators:dst
-**Donor |	relators:dnr**
+**Donor** |	**relators:dnr**
 Draftsman |	relators:drm
 Dubious author |	relators:dub
-**Editor |	relators:edt**
+**Editor** |	**relators:edt**
 Editor of compilation |	relators:edc
 Editor of moving image work |	relators:edm
 Electrician |	relators:elg
@@ -122,18 +122,18 @@ Film producer |	relators:fmp
 First party |	relators:fpy
 Forger |	relators:frg
 Former owner |	relators:fmo
-**Funder |	relators:fnd**
+**Funder** |	**relators:fnd**
 Geographic information specialist |	relators:gis
 Graphic technician |	relators:grt
 Honoree |	relators:hnr
 Host |	relators:hst
 Host institution |	relators:his
 Illuminator |	relators:ilu
-**Illustrator |	relators:ill**
+**Illustrator** |	**relators:ill**
 Inscriber |	relators:ins
 Instrumentalist |	relators:itr
-**Interviewee |	relators:ive**
-**Interviewer |	relators:ivr**
+**Interviewee** |	**relators:ive**
+**Interviewer** |	**relators:ivr**
 Inventor |	relators:inv
 Issuing body |	relators:isb
 Judge |	relators:jud
@@ -204,7 +204,7 @@ Project director |	relators:pdr
 Proofreader |	relators:pfr
 Provider |	relators:prv
 Publication place |	relators:pup
-**Publisher |	relators:pbl**
+**Publisher** |	**relators:pbl**
 Publishing director |	relators:pbd
 Puppeteer |	relators:ppt
 Radio director |	relators:rdd
