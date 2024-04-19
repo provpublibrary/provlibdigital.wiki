@@ -2,6 +2,10 @@ Video content is hosted on PPL's YouTube account, which is then embedded on Prov
 
 **Metadata Prep**
 
+| `field_model` | `field_resource_type` | `field_display_hint` | `field_media_oembed_video` |
+|---------------|-----------------------|----------------------|----------------------------|
+| Video         | Moving Image          | Remote Media         | [YouTube URL]              |
+
 **Upload to YouTube**
 
 Videos are uploaded to Providence Public Library's YouTube account
