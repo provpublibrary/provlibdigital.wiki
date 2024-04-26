@@ -12,6 +12,8 @@ Content > Add Content > Repository Item
 
     * Most finding aids are published on [Archives Space](https://ppl.libraryhost.com)
 
+        * [Collection FA to Website Status spreadsheet](https://docs.google.com/spreadsheets/d/1MW66wXHPDyDdcArZLqig214mo7flgK-34D6ohmHUI8Y/edit#gid=0)
+
     * Refer to the Scope and Contents and Biographical/Historical Note in the finding aid
 
     * Add a button linking to the finding aid: `<p><a class="file-download file-download-application file-download-pdf button button-action fa-download" href="[finding aid url]" target="_blank">Finding Aid</a></p>`
