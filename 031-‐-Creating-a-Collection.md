@@ -4,15 +4,17 @@ Content > Add Content > Repository Item
 
 * **ID** - The collection number.
 
-    * List of Collection IDs
+    * List of Collection IDs on [Air Table](https://airtable.com/appmhOjAKFXBRJjQG/tblfEtratj7jULQ8V/viwVTzYSHRQvqenX2?blocks=hide)
 
 * **Resource Type** - Select "Collection" from the drop down menu
 
 * **Description**
 
-    * Finding aids are published on ArchiveSpace
+    * Most finding aids are published on [Archives Space](https://ppl.libraryhost.com)
 
-    * Refer to the Scope and Contents and Biographical/Historical Note in the finding aid. 
+    * Refer to the Scope and Contents and Biographical/Historical Note in the finding aid
+
+    * Add a button linking to the finding aid: `<p><a class="file-download file-download-application file-download-pdf button button-action fa-download" href="[finding aid url]" target="_blank">Finding Aid</a></p>`
 
 * **Model** - Select "Collection" from the drop down menu.
 
