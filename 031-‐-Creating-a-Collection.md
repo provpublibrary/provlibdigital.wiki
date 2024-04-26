@@ -1,4 +1,4 @@
-A Collection is a repository item, which collection items or records will become members of. It is helpful to create an empty collection before ingesting the items.
+A Collection is a repository item, which collection items or records will become members of. It is helpful to create an empty collection through the ProvLibDigital dashboard before ingesting any content.
 
 Content > Add Content > Repository Item
 
