@@ -16,7 +16,9 @@ Content > Add Content > Repository Item
 
     * Refer to the Scope and Contents and Biographical/Historical Note in the finding aid
 
-    * Add a button linking to the finding aid: `<p><a class="file-download file-download-application file-download-pdf button button-action fa-download" href="[finding aid url]" target="_blank">Finding Aid</a></p>`
+    * Add a button linking to the finding aid: 
+
+        `<p><a class="file-download file-download-application file-download-pdf button button-action fa-download" href="[finding aid url]" target="_blank">Finding Aid</a></p>`
 
 * **Model** - Select "Collection" from the drop down menu.
 
