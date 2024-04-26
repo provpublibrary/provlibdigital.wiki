@@ -1,5 +1,7 @@
 A Collection is a repository item, which collection items or records will become members of. It is helpful to create an empty collection through the ProvLibDigital dashboard before ingesting any content.
 
+### Adding a Collection to ProvLibDigital
+
 Content > Add Content > Repository Item
 
 * **ID** - The collection number.
@@ -29,3 +31,5 @@ Content > Add Content > Repository Item
     * Uncheck "Generate automatic URL alias"
 
     * Enter `/collection/[ID]` under "URL alias."
+
+### Adding Content to a Collection
