@@ -33,3 +33,5 @@ Content > Add Content > Repository Item
     * Enter `/collection/[ID]` under "URL alias."
 
 ### Adding Content to a Collection
+
+Records in the metadata spreasheet are associated with the collection on PLD through the collection's **Node ID**
