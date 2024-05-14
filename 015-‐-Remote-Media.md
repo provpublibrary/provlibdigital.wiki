@@ -6,9 +6,6 @@ Video content is hosted on PPL's YouTube account, which is then embedded on Prov
 
 Videos are uploaded to Providence Public Library's YouTube account
 
-username: `provlibYT@gmail.com`
-password:  `pplSM-2020!`
-
 Leave unlisted
 
 Assign a category and add to playlist
