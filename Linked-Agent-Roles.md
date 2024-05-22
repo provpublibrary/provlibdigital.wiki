@@ -47,7 +47,7 @@ Assignee |	relators:asg
 Associated name |	relators:asn
 Attributed name |	relators:att
 Auctioneer |	relators:auc
-**Author |	relators:aut**
+**Author** |	**relators:aut**
 Author in quotations or text abstracts |	relators:aqt
 Author of afterword, colophon, etc. |	relators:aft
 Author of dialog |	relators:aud
@@ -145,7 +145,7 @@ Film director |	relators:fmd
 Film distributor |	relators:fds
 Film editor |	relators:flm
 Film producer |	relators:fmp
-**Filmmaker |	relators:fmk**
+**Filmmaker** |	**relators:fmk**
 First party |	relators:fpy
 Forger |	relators:frg
 Former owner |	relators:fmo
