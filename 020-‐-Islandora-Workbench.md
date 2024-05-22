@@ -1,3 +1,7 @@
+### References
+
+[Islandora Workbench Documentation](https://mjordan.github.io/islandora_workbench_docs/)
+
 ## Ingest
 
 ### Confirm your files are in place
