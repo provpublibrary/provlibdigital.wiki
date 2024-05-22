@@ -1,10 +1,12 @@
-References
+### References
 
 [MARC Code List for Relators](https://www.loc.gov/marc/relators/relaterm.html)
 
 [Workbench Documentation](https://mjordan.github.io/islandora_workbench_docs/fields/#typed-relation-fields)
 
-Linked agents are the individuals or organizations that are connected to materials in the collections.
+## Linked Agents
+
+Linked agents are the individuals or organizations that are connected to materials in the collections. Note: In some documentation, this field is referred to as "Typed Relation."
 
 An item can have multiple Linked Agents, separated by the pipe character "|"
 
