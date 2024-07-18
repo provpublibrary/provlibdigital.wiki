@@ -10,7 +10,7 @@ Islandora Workbench requires several files to run a batch ingest.
 
 | Filetype   | Description                                                                      | Environment          | Filename format              | Example location                                   |
 |------------|----------------------------------------------------------------------------------|----------------------|------------------------------|----------------------------------------------------|
-| CSV        | Contains the metadata for a batch ingest.                                        | Staging & Production | [coll-number].csv            | /mnt/ingest/**002-01-01/002-01-01**.csv                |
+| CSV        | Contains the metadata for a batch ingest.                                        | Staging & Production | [coll-number].csv            | /mnt/ingest/**002-01-01**.csv                |
 | YML        | Contains the instructions for Islandora Workbench to run the ingest command.     | Staging              | create_s_[your initials].yml | /opt/islandora-workbench/create_s_**jsf**.yml          |
 |            |                                                                                  | Production           | create_p_[your initials].yml | /mnt/ingest/islandora-workbench/create_p_**jsf**.yml   |
 | Media file | The file or files that correspond with the records described in the metadata CSV | Staging & Production | [field_identifier].[ext]     | /mnt/ingest/**002-01-01/providencedirect1824unse.pdf** |
